@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Urban Home Goods</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="products.html">
+
+    <style>
+      .hero {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 5px;
+        text-decoration-line: none;
+      }
+
+      .hero-btn:hover {
+        background-color: rgb(71, 12, 7);
+        color:blanchedalmond;
+        padding: 9px 15px;
+        border: navajowhite;
+        border-radius: 5px;
+        font-size: 20px;
+        cursor: pointer;
+        transition: 0.3s ease-out;
+        text-decoration-line: none;
+
+      }
+      body {
+        text-decoration: none;
+        font-size: larger;
+        color: orange;
+      }
+
+      .shop-btn:hover {
+        background-color: rgb(71, 12, 12);
+        color: white;
+        padding: 12px 25px;
+        border: brown;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        text-decoration: none;
+        
+      }
+      h1 {
+        text-align: center;
+        color:olive;
+      
+      }
+      h2 {
+        color: olivedrab;}
+      .cart-sidebar {
+        grid-area: span;
+        position: fixed;
+        right: 0;
+        top: 0;
+        width: 80px;
+        height: 100vh;
+      background: border-box rgb(170, 168, 167) padding-box;
+      }
+
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Urban Home Goods</h1>
+      <a href="products.html" class="shop-btn">SHOP NOW!!</a>
+    </header>
+
+    <section class="hero" id="products">
+      <h2>Transform Your Living Space</h2>
+
+      <p>Modern furniture & décor for stylish homes.</p>
+      <a href="products.html" class="hero-btn"> Explore Products</a>
+   
+<select>
+  <option>Sort by Price</option>
+  <option>Low to High</option>
+  <option>High to Low</option>
+</select>
+
+<input type="text" placeholder="Search home items">
+        <br />
+    <br />
+    <br />
+    <div>
+      <aside class="cart-sidebar">
+        <h2>Your Cart</h2>
+      </aside>
+    </div>
+  </body>
+    
+
+    
+    
+
+    
+      <img
+        src="images/Discover a playful, bright living room filled with….jfif"
+        alt="living room"
+      />
+
+      
+    </section>
+  </body>
+</html>
